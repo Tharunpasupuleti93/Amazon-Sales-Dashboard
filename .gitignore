@@ -1,0 +1,10 @@
+# Ignore temporary files
+*.pyc
+__pycache__/
+.DS_Store
+
+# Keep the main data files but ignore old small ones
+raw_sales_data.csv
+cleaned_sales_data.csv
+cleaned_sales_data.xlsx
+amazon_sales.db
